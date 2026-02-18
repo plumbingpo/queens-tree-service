@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://queenstreeguys.com/sitemap.xml
